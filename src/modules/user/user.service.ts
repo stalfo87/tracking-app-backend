@@ -10,4 +10,9 @@ export class UserService {
   findOneById(id: number) {
     return this.userRepository.findOneById(id)
   }
+
+  findOneByEmail(email: string) {
+    return this.userRepository.findOneByEmail(email)
+
+  }
 }

@@ -6,6 +6,7 @@ import { UserRepository } from './user.repository.js';
 
 @Module({
     imports: [PrismaModule],
-    providers: [UserService, UserResolver, UserRepository]
+    providers: [UserService, UserResolver, UserRepository],
+    exports: [UserService]
 })
-export class UserModule {}
+export class UserModule { }
